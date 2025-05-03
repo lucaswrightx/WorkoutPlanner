@@ -1,0 +1,13 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+# venv
+.venv/
+venv/
+# data
+data/
+# OS
+.DS_Store
+# editor
+.idea/
+.vscode/
