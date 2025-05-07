@@ -48,4 +48,4 @@ def list_days() -> List[str]:
 
 def suggest_split() -> List[str]:
     # naive 4-day split
-    return ["Push", "Pull", "Legs", "Full Body"]
+    return ["Upper", "Lower", "Push", "Pull"]
