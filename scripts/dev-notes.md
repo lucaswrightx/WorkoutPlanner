@@ -1,3 +1,4 @@
 - backlog: add export to CSV
 - idea: simple weekly template generator
 - note: consider tagging workouts with focus (strength/hypertrophy)
+- scratch: csv export format columns decided later
