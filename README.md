@@ -1,4 +1,4 @@
-# WorkoutPlanner
+# WorkoutPlanner — tiny solo utility
 
 A simple CLI + JSON-based personal workout planner.
 
