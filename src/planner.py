@@ -24,7 +24,7 @@ class Workout:
 def load_db() -> Dict[str, Any]:
     if DB_PATH.exists():
         return json.loads(DB_PATH.read_text())
-    return {"workouts": []}
+    return dict(workouts=[]) 
 
 
 def save_db(db: Dict[str, Any]) -> None:
